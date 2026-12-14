@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "texturemixer",
+	"version": "${version}",
+	"name": "Texture Mixer",
+	"description": "Pick a different texture for each block or item from all your resource packs, without stacking hundreds of packs.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.texturemixer.client.TextureMixerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
